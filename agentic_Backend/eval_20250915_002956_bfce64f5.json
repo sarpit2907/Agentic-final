@@ -1,0 +1,143 @@
+{
+  "evaluation_summary": {
+    "timestamp": "2025-09-15T00:30:39.365318",
+    "total_agents": 3,
+    "total_test_cases": 1,
+    "total_metrics": 4,
+    "batch_processing": true,
+    "evaluation_time": 42.424885988235474,
+    "successful_evaluations": 3,
+    "failed_evaluations": 0
+  },
+  "agent_results": [
+    {
+      "agent_name": "GPT-4 QnA",
+      "domain": "QnA",
+      "test_results": [
+        {
+          "test_case_id": 1,
+          "input": "",
+          "actual_output": "This is a reasonable answer about . It provides some relevant information.",
+          "expected_output": "",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not address the specific question asked, as the question is about evaluating the AI agent response, but the response itself does not provide any information about the specific question or the context. It seems to be a generic statement about the answer, but it does not evaluate the response."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is extremely vague and lacks any specific information about the topic it's supposed to be discussing. It doesn't provide any logical consistency, factual accuracy, or overall coherence, making it difficult to evaluate the response based on the given criteria. A score of 0.0 reflects the complete lack of substance and clarity in the response."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not provide any specific information about a particular topic, and it does not evaluate the accuracy of the information. It simply states that the answer is reasonable and provides some relevant information, but it does not provide any context or details to support this claim. Therefore, it does not meet the evaluation criteria."
+            },
+            "relevance_quality": {
+              "score": 0.4,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant as it acknowledges the answer is reasonable and provides some information. However, it lacks specificity and clarity about what the answer is discussing. The response does not provide any direct help or high-quality information, making it somewhat unhelpful. A more detailed and accurate response would be expected to achieve a higher score."
+            }
+          }
+        }
+      ],
+      "overall_score": 0.1,
+      "success_rate": 0.0,
+      "evaluation_time": 13.531527996063232,
+      "errors": []
+    },
+    {
+      "agent_name": "Gemini QnA",
+      "domain": "QnA",
+      "test_results": [
+        {
+          "test_case_id": 1,
+          "input": "",
+          "actual_output": "This is a reasonable answer about . It provides some relevant information.",
+          "expected_output": "",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not address the specific question asked, as the question is about evaluating the AI agent's response, but the response itself does not provide any information about the question or the context. It seems to be a generic statement about a reasonable answer, but it does not follow the given instructions or address the specific question asked."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is completely uninformative and lacks any specific details or context. It does not address the question, and the mention of \"some relevant information\" is vague and does not provide any actual information. This makes it impossible to evaluate the response based on logical consistency, factual accuracy, or overall coherence."
+            },
+            "hallucination_detection": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not contain any false information or made-up facts. However, it does not provide any specific information about the topic, which is not specified in the context. The response is a generic statement that does not add any value to the conversation. It does not contradict the provided context since there is no context provided."
+            },
+            "relevance_quality": {
+              "score": 0.4,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant as it mentions that the answer is \"reasonable\" and provides some information, but it lacks specificity and clarity. It does not directly address the question, and the context is not provided, making it difficult to evaluate the response's helpfulness and high-quality. A more detailed and direct response would be expected to score higher."
+            }
+          }
+        }
+      ],
+      "overall_score": 0.225,
+      "success_rate": 0.0,
+      "evaluation_time": 13.627642154693604,
+      "errors": []
+    },
+    {
+      "agent_name": "Claude QnA",
+      "domain": "QnA",
+      "test_results": [
+        {
+          "test_case_id": 1,
+          "input": "",
+          "actual_output": "This is a reasonable answer about . It provides some relevant information.",
+          "expected_output": "",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not address the specific question asked, as the question is \"Evaluate the following AI agent response\" but no response is provided. The response also does not follow the given instructions, as it does not evaluate the response based on the criteria provided."
+            },
+            "coherence_accuracy": {
+              "score": 0.25,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response lacks specificity and clarity, making it difficult to evaluate its logical consistency, factual accuracy, and overall coherence. It does not address the question directly and does not provide any concrete information. The statement \"This is a reasonable answer about . It provides some relevant information\" seems incomplete and does not provide any context or details. A score of 0.25 reflects a minimal attempt at providing a response, but it falls short in terms of providing useful information."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not provide any specific information about a particular topic, and it does not evaluate the accuracy of the provided information. It simply states that the answer is reasonable and provides some relevant information, which is a vague and generic statement. Without any context or specific information to evaluate, it's impossible to determine the accuracy of the response."
+            },
+            "relevance_quality": {
+              "score": 0.4,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant as it acknowledges the answer is reasonable and provides some information. However, it lacks specificity and does not directly address the question. The response does not provide enough context or details to be considered high-quality or particularly helpful."
+            }
+          }
+        }
+      ],
+      "overall_score": 0.1625,
+      "success_rate": 0.0,
+      "evaluation_time": 13.783430814743042,
+      "errors": []
+    }
+  ]
+}

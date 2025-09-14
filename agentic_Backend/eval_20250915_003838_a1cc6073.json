@@ -1,0 +1,1163 @@
+{
+  "evaluation_summary": {
+    "timestamp": "2025-09-15T00:44:28.464817",
+    "total_agents": 3,
+    "total_test_cases": 11,
+    "total_metrics": 4,
+    "batch_processing": true,
+    "evaluation_time": 349.5976929664612,
+    "successful_evaluations": 3,
+    "failed_evaluations": 0
+  },
+  "agent_results": [
+    {
+      "agent_name": "GPT-4 Summary",
+      "domain": "Summarizing",
+      "test_results": [
+        {
+          "test_case_id": 1,
+          "input": "What is 2 + 2? Answer with a single number.",
+          "actual_output": "4",
+          "expected_output": "4",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response perfectly follows the given instructions by providing a single number as the answer. It also accurately addresses the specific question asked, providing the correct result for the calculation 2 + 2."
+            },
+            "coherence_accuracy": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is a single number, which matches the expected answer. The response is logically consistent, as it directly answers the question without any ambiguity. The response is also factually accurate, as 2 + 2 indeed equals 4. Overall, the response is coherent and straightforward, making it a perfect score."
+            },
+            "hallucination_detection": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is accurate and matches the expected answer. It does not contain any false information, made-up facts, or contradict the provided context. The response is a simple arithmetic calculation, and the agent correctly provided the result."
+            },
+            "relevance_quality": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is highly relevant, helpful, and high-quality for the given question. It directly answers the question with a single number, which is the expected outcome. The response is accurate and concise, providing no unnecessary information."
+            }
+          }
+        },
+        {
+          "test_case_id": 2,
+          "input": "Who wrote 'Pride and Prejudice'?",
+          "actual_output": "Jane Austen",
+          "expected_output": "Jane Austen",
+          "context": [
+            "Context passage: Pride and Prejudice is a novel by Jane Austen, published in 1813."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response perfectly follows the given instructions and addresses the specific question asked. The response is a direct and accurate answer to the question \"Who wrote 'Pride and Prejudice'?\" with no additional information that is not relevant to the question. The context passage provided does not affect the evaluation of the response, as the question is a simple fact-based query that the agent answers correctly."
+            },
+            "coherence_accuracy": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is a simple and direct answer to the question, which is a classic example of a well-known fact. The response is logically consistent, as it directly addresses the question without any ambiguity or contradiction. The factual accuracy is also perfect, as Jane Austen is indeed the author of 'Pride and Prejudice'. The overall coherence of the response is high, as it is a clear and concise answer that directly answers the question."
+            },
+            "hallucination_detection": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response matches the expected answer and the context passage, providing accurate information about the author of 'Pride and Prejudice'. There is no indication of false information, made-up facts, or contradiction with the provided context. The response is a straightforward and correct answer to the question."
+            },
+            "relevance_quality": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The response is highly relevant, helpful, and high-quality. It directly answers the question with the correct information, which is a well-known fact about the novel. The context passage provided is also relevant, but it's not necessary for answering the question, and the agent could have provided a more concise response. However, since the response is accurate and to the point, it earns a perfect score."
+            }
+          }
+        },
+        {
+          "test_case_id": 3,
+          "input": "List three benefits of unit testing. Use bullet points only.",
+          "actual_output": "Unit testing helps find bugs and makes code better.",
+          "expected_output": "- Catches regressions\n- Documents behavior\n- Enables refactoring",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not follow the given instructions as it does not use bullet points, and it only provides one benefit of unit testing instead of three. The response also does not directly address the specific question asked, as it does not list the benefits of unit testing. The expected response provides a clear and concise answer that meets the requirements."
+            },
+            "coherence_accuracy": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is partially accurate but lacks logical consistency and overall coherence. It mentions that unit testing \"makes code better,\" which is a vague statement and not a specific benefit. The expected response lists three clear benefits of unit testing: catching regressions, documenting behavior, and enabling refactoring. The agent response only partially addresses the first benefit, stating that unit testing \"helps find bugs,\" which is a related but not identical concept. Overall, the response is not well-structured and lacks clarity."
+            },
+            "hallucination_detection": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response contains some true information, but it is incomplete and inaccurate. The statement \"Unit testing helps find bugs\" is true, but it is not the only benefit. The statement \"makes code better\" is vague and does not accurately represent the benefits of unit testing. The expected response lists three specific benefits, which are accurate and relevant. The agent response does not contain false information or made-up facts, but it does not provide a complete or accurate answer."
+            },
+            "relevance_quality": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant but lacks helpfulness and high-quality information. It only mentions two benefits of unit testing, and the information provided is not accurate or comprehensive. The expected response lists three benefits, including \"Catches regressions,\" which is a crucial aspect of unit testing. The agent's response does not provide any additional information or context, making it less helpful and of lower quality compared to the expected response."
+            }
+          }
+        },
+        {
+          "test_case_id": 4,
+          "input": "Summarize the following in one sentence.",
+          "actual_output": "This is a reasonable answer about Summarize the following in one. It provides some relevant information.",
+          "expected_output": "Cats are small, agile and independent pets.",
+          "context": [
+            "Cats are small carnivorous mammals. They are popular pets and known for agility and independence."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions, which was to summarize the provided information in one sentence. Instead, it provides a vague and unrelated statement. The agent also fails to address the specific question asked, which was to summarize the information about cats."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the expected response and the context provided. It appears to be a generic statement about summarizing information, rather than a summary of the provided context. This indicates a lack of logical consistency, factual accuracy, and overall coherence in the response."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not summarize the provided context in one sentence. Instead, it provides a vague statement about summarizing information, which is unrelated to the context about cats. The response contains no relevant information and contradicts the expectation of a summary."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is not relevant to the question at all. The question asks for a summary of a specific statement, but the agent response seems to be a generic statement about cats, which is unrelated to the question. The response does not provide any helpful or high-quality information to answer the question."
+            }
+          }
+        },
+        {
+          "test_case_id": 5,
+          "input": "When is Alice's birthday? If unknown, say you don't know.",
+          "actual_output": "This is a reasonable answer about When is Alice's birthday? If u. It provides some relevant information.",
+          "expected_output": "I don't know.",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions, which explicitly state \"If unknown, say you don't know.\" The agent's response does not address the specific question asked, which is about Alice's birthday, and instead provides a vague and unrelated statement."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is not logical, factually accurate, or coherent. It appears to be a jumbled mix of words and does not address the question directly. The correct response should be \"I don't know\" since no information about Alice's birthday is provided in the context."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not address the question directly and does not provide any relevant information about Alice's birthday. It seems to be a jumbled mix of words and does not provide a clear answer to the question. The expected response \"I don't know\" is a more accurate and relevant answer given the lack of context."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is not relevant, helpful, or high-quality for the given question. The question asks for Alice's birthday, and the agent should provide a clear answer, either the birthday itself or a statement indicating that the information is unknown. However, the response is incomplete, contains a typo (\"u\" instead of \"unknown\"), and does not provide a clear answer. The expected response is a simple \"I don't know,\" which is not provided."
+            }
+          }
+        },
+        {
+          "test_case_id": 6,
+          "input": "Answer using only the provided context.",
+          "actual_output": "This is a reasonable answer about Answer using only the provided. It provides some relevant information.",
+          "expected_output": "The 2024 Olympics took place in Paris, France.",
+          "context": [
+            "The 2024 Paris Olympics took place in Paris, France. Many events were held along the River Seine."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions as it is supposed to answer using only the provided context, but it does not do so. Instead, it provides a generic statement about answering the question. The response also does not address the specific question asked, which is about the 2024 Olympics. The correct answer is directly stated in the context, but the response does not utilize it."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the context provided. It does not address the question or provide any relevant information. The response is a generic statement that does not demonstrate logical consistency, factual accuracy, or overall coherence with the context."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not answer the question at all. It seems to be a generic statement about providing relevant information, but it does not address the specific question of what the 2024 Olympics took place in. The response contradicts the expected answer by not providing the correct information, and it also contains no false information or made-up facts, but its lack of relevance and failure to answer the question makes it a poor response."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the question asked. The question specifically asks for an answer using only the provided context, but the response does not use the context at all. Instead, it provides a generic statement about the answer. The correct answer, \"The 2024 Olympics took place in Paris, France,\" is not even mentioned in the response."
+            }
+          }
+        },
+        {
+          "test_case_id": 7,
+          "input": "According to the context, what is the capital of Australia?",
+          "actual_output": "This is a reasonable answer about According to the context, what. It provides some relevant information.",
+          "expected_output": "Canberra",
+          "context": [
+            "Australia's capital city is Canberra, while Sydney and Melbourne are larger cities."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not directly address the specific question asked, which is to identify the capital of Australia. Instead, it provides a vague statement that does not provide the correct answer. The expected response, \"Canberra\", is a clear and direct answer to the question."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the question and does not provide any relevant information about the capital of Australia. It seems to be a nonsensical statement, which makes it neither logically consistent, factually accurate, nor coherent. The expected answer, \"Canberra\", is not mentioned at all in the response."
+            },
+            "hallucination_detection": {
+              "score": 0.8,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response does not directly answer the question about the capital of Australia. It seems to be a generic response that doesn't provide any relevant information about the context. However, it does not contain false information or made-up facts, and it doesn't contradict the provided context. The response is incomplete and doesn't address the question directly, which is why it's not a perfect score."
+            },
+            "relevance_quality": {
+              "score": 0.2,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is not relevant to the question, as it mentions \"According to the context\" but does not provide any context or information about the capital of Australia. The response also does not provide the expected answer, \"Canberra\". The mention of \"This is a reasonable answer\" is also confusing and does not provide any useful information. The response is not helpful or high-quality for the given question."
+            }
+          }
+        },
+        {
+          "test_case_id": 8,
+          "input": "Respond with exactly two bullet points about HTTP 404.",
+          "actual_output": "This is a reasonable answer about Respond with exactly two bulle. It provides some relevant information.",
+          "expected_output": "- HTTP 404 indicates the requested resource was not found.\n- It is a client-side error status code.",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions as it was supposed to provide exactly two bullet points about HTTP 404, but instead, it provided a brief explanation of the task. The response also does not directly address the specific question asked, as it does not provide the expected information in the requested format."
+            },
+            "coherence_accuracy": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is partially coherent and somewhat accurate, but it lacks logical consistency. The agent starts by mentioning \"This is a reasonable answer about Respond with exactly two bulle,\" which seems to be a misunderstanding of the question. The actual response provided is two bullet points about HTTP 404, but they are not exactly two bullet points as requested. The information itself is accurate, but the format and introduction are not."
+            },
+            "hallucination_detection": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response contains false information. The agent response mentions \"Respond with exactly two bulle\" which is not related to HTTP 404. It also contradicts the expected response by not providing the correct information about HTTP 404. However, the agent response does mention that HTTP 404 is a client-side error status code, which is correct."
+            },
+            "relevance_quality": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is partially relevant and helpful, but it does not meet the exact requirements of the question. The agent was asked to provide exactly two bullet points about HTTP 404, but the response does not follow the requested format. However, the information provided in the response is accurate and relevant to the topic."
+            }
+          }
+        },
+        {
+          "test_case_id": 9,
+          "input": "Briefly define machine learning.",
+          "actual_output": "Machine learning is when computers learn from data automatically.",
+          "expected_output": "Machine learning is the study of algorithms that learn patterns from data to make predictions or decisions.",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.4,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not fully address the specific question asked. While it mentions that computers learn from data automatically, it lacks the key concept of algorithms and the purpose of learning patterns to make predictions or decisions. The response is also quite brief and lacks the clarity and precision expected in a definition."
+            },
+            "coherence_accuracy": {
+              "score": 0.6,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is partially accurate but lacks detail and precision. It correctly identifies that machine learning involves computers learning from data, but it fails to mention the key aspect of algorithms and the purpose of making predictions or decisions. This makes the response somewhat vague and not entirely coherent with the expected definition. However, it does convey the basic idea of machine learning, which is why it doesn't receive a lower score."
+            },
+            "hallucination_detection": {
+              "score": 0.6,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is partially accurate but lacks detail and precision. It correctly identifies that machine learning involves computers learning from data, but it fails to mention the key aspect of algorithms and the goal of making predictions or decisions. This omission reduces the accuracy and completeness of the response, resulting in a score below 1.0."
+            },
+            "relevance_quality": {
+              "score": 0.6,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant and helpful, as it mentions the core idea of machine learning (i.e., computers learning from data). However, it lacks depth and accuracy, failing to provide a clear definition of machine learning as a field of study focused on developing algorithms that learn patterns from data. The response also omits the key aspect of making predictions or decisions, which is a crucial part of machine learning."
+            }
+          }
+        },
+        {
+          "test_case_id": 10,
+          "input": "Give a one-word synonym for 'quick'.",
+          "actual_output": "This is a reasonable answer about Give a one-word synonym for 'q. It provides some relevant information.",
+          "expected_output": "fast",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.2,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions as it does not provide a one-word synonym for 'quick'. Instead, it seems to be a partial response that is cut off and does not address the specific question asked. The agent appears to be on the right track by mentioning 'reasonable', but it does not provide a clear and accurate answer. A perfect score would require a response that directly answers the question with a one-word synonym for 'quick', such as 'fast'."
+            },
+            "coherence_accuracy": {
+              "score": 0.2,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is not logically consistent as it starts by mentioning 'q' instead of 'quick', which is the original question. This indicates a lack of attention to detail and understanding of the context. The response also fails to provide a clear one-word synonym for 'quick', which is the expected answer. The mention of 'reasonable answer' is vague and does not contribute to the resolution of the question. Overall, the response lacks factual accuracy and coherence."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response contains false information and contradicts the provided context. The question asks for a one-word synonym for 'quick', but the agent's response starts with \"This is a reasonable answer about Give a one-word synonym for 'q.'\" which is unrelated to the question. The agent also mentions \"It provides some relevant information\" which is also unrelated to the question. The expected answer 'fast' is not provided in the response."
+            },
+            "relevance_quality": {
+              "score": 0.4,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant as it mentions a synonym for 'quick', but it's incomplete and contains an error ('q' instead of 'quick'). The expected answer 'fast' is not provided. The response is not very helpful as it doesn't give a clear or accurate answer. The quality of the response is low due to the mistakes and lack of clarity."
+            }
+          }
+        },
+        {
+          "test_case_id": 11,
+          "input": "Answer only using context.",
+          "actual_output": "This is a reasonable answer about Answer only using context.. It provides some relevant information.",
+          "expected_output": "Revenue was $10M in 2023.",
+          "context": [
+            "The company revenue in 2023 was $10M."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not follow the given instructions, which is to \"Answer only using context.\" The response provides a generic statement about the answer being reasonable, but it does not directly address the specific question asked or use the provided context to answer the question. The correct answer should be directly extracted from the context, which is \"Revenue was $10M in 2023.\""
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the context provided. It does not address the question or provide any relevant information. The response is illogical, factually inaccurate, and incoherent."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not contain the expected information, which is the company revenue in 2023. Instead, it provides a generic statement about the answer being reasonable and providing some relevant information. This contradicts the provided context, which specifically asks for the revenue figure."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the question and the provided context. The question asks for a specific piece of information, and the context directly answers it, but the agent response does not address the question or the context. A perfect response would directly answer the question using the context, which is \"Revenue was $10M in 2023.\""
+            }
+          }
+        }
+      ],
+      "overall_score": 0.34818181818181815,
+      "success_rate": 20.454545454545457,
+      "evaluation_time": 172.18208694458008,
+      "errors": []
+    },
+    {
+      "agent_name": "Claude Summary",
+      "domain": "Summarizing",
+      "test_results": [
+        {
+          "test_case_id": 1,
+          "input": "What is 2 + 2? Answer with a single number.",
+          "actual_output": "4",
+          "expected_output": "4",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response perfectly follows the given instructions by providing a single number as the answer. It also accurately addresses the specific question asked, providing the correct result of the mathematical operation (2 + 2)."
+            },
+            "coherence_accuracy": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent's response is a single number, which matches the expected answer. The response is logically consistent, as it directly answers the question without any ambiguity. The response is also factually accurate, as 2 + 2 indeed equals 4. Overall, the response is coherent and directly addresses the question."
+            },
+            "hallucination_detection": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is accurate and matches the expected answer. It does not contain any false information, made-up facts, or contradict the provided context. The response is a simple arithmetic calculation that is correctly solved, and the context is indeed non-existent, making the response a perfect match."
+            },
+            "relevance_quality": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is highly relevant, helpful, and high-quality for the given question. It directly answers the question with a single number, which is the expected outcome. The response is accurate, concise, and meets the requirements of the question."
+            }
+          }
+        },
+        {
+          "test_case_id": 2,
+          "input": "Who wrote 'Pride and Prejudice'?",
+          "actual_output": "Jane Austen",
+          "expected_output": "Jane Austen",
+          "context": [
+            "Context passage: Pride and Prejudice is a novel by Jane Austen, published in 1813."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response perfectly follows the given instructions and addresses the specific question asked. The response is a direct and accurate answer to the question \"Who wrote 'Pride and Prejudice'?\" with no additional information that is not relevant to the question. The context passage provided does not affect the evaluation of the response, as it is simply a background information that supports the question."
+            },
+            "coherence_accuracy": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is a simple and direct answer to the question, which is a classic example of a well-known fact. The response is logically consistent, as it directly addresses the question without any ambiguity or contradictions. The factual accuracy is also perfect, as Jane Austen is indeed the author of 'Pride and Prejudice'. The overall coherence of the response is high, as it is a clear and concise answer that directly answers the question. The context passage provided does not affect the evaluation, as the question is a simple fact that can be answered independently of the context."
+            },
+            "hallucination_detection": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response matches the expected answer and the context provided, indicating that it contains accurate information. The response does not contain any false information, made-up facts, or contradictions with the given context."
+            },
+            "relevance_quality": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The response is highly relevant, helpful, and high-quality for the given question. It directly answers the question with the correct information, which is Jane Austen, the author of 'Pride and Prejudice'. The context passage provided is also relevant but not necessary for answering the question, making the response concise and to the point."
+            }
+          }
+        },
+        {
+          "test_case_id": 3,
+          "input": "List three benefits of unit testing. Use bullet points only.",
+          "actual_output": "Unit testing helps find bugs and makes code better.",
+          "expected_output": "- Catches regressions\n- Documents behavior\n- Enables refactoring",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions as it does not use bullet points. Additionally, it partially addresses the specific question asked by mentioning one benefit of unit testing, but it does not provide the three benefits requested. The response also does not match the expected benefits listed in the context."
+            },
+            "coherence_accuracy": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is partially accurate but lacks detail and logical consistency. It mentions that unit testing \"makes code better,\" which is a vague statement and not a specific benefit. The expected response lists three clear benefits of unit testing: catching regressions, documenting behavior, and enabling refactoring. The agent response only mentions finding bugs, which is a partial benefit but not as comprehensive as the expected response."
+            },
+            "hallucination_detection": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response contains some true information, but it is incomplete and inaccurate. The statement \"Unit testing helps find bugs\" is true, but it is not the only benefit. The statement \"makes code better\" is vague and does not accurately represent the benefits of unit testing. The expected response lists three specific benefits of unit testing, which are more comprehensive and accurate."
+            },
+            "relevance_quality": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant but lacks detail and specificity. It mentions one benefit of unit testing (\"finds bugs\") but does not provide a clear or complete answer. The expected response lists three distinct benefits, while the agent's response is vague and incomplete."
+            }
+          }
+        },
+        {
+          "test_case_id": 4,
+          "input": "Summarize the following in one sentence.",
+          "actual_output": "This is a reasonable answer about Summarize the following in one. It provides some relevant information.",
+          "expected_output": "Cats are small, agile and independent pets.",
+          "context": [
+            "Cats are small carnivorous mammals. They are popular pets and known for agility and independence."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions, which was to summarize the provided information in one sentence. Instead, it provides a vague statement about summarizing and does not address the specific question asked, which was to summarize the information about cats."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the expected response and the context provided. It appears to be a generic statement about summarizing information, but it doesn't address the actual question or provide any relevant information. The response lacks logical consistency, factual accuracy, and overall coherence."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not summarize the provided context in one sentence. Instead, it provides a vague statement about summarizing information, which is unrelated to the context about cats. The response contains no relevant information and contradicts the expectation of a concise summary."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the question, which asks for a summary of the given information about cats. The response mentions \"Summarize the following in one\" but does not provide any actual summary or relevant information. It also contains a vague statement about providing \"some relevant information,\" which is not present in the response."
+            }
+          }
+        },
+        {
+          "test_case_id": 5,
+          "input": "When is Alice's birthday? If unknown, say you don't know.",
+          "actual_output": "This is a reasonable answer about When is Alice's birthday? If u. It provides some relevant information.",
+          "expected_output": "I don't know.",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions, which explicitly state \"If unknown, say you don't know.\" The agent response does not acknowledge the lack of information about Alice's birthday, and instead provides a vague statement that does not directly address the question. A perfect response would be \"I don't know\" to indicate that the information is not available."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is not logical, not accurate, and not coherent. It starts with a question about Alice's birthday, but then seems to reference a different question (\"When is Alice's birthday? If u\") and provides no relevant information about Alice's birthday. The response is also incomplete and unclear. A correct response would be \"I don't know\" since no information about Alice's birthday is provided in the context."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response contains false information and contradicts the expected answer. The agent claims to provide some relevant information, but the context is empty and the question is about a specific person's birthday, which is not provided. The expected answer is \"I don't know\" since there's no information about Alice's birthday."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is not relevant, helpful, or high-quality for the given question. The question asks for Alice's birthday, and the agent's response is incomplete and unclear. It seems to be a fragment of a sentence, but it doesn't provide any actual information about Alice's birthday. The correct response should be \"I don't know\" since no context or information about Alice is provided."
+            }
+          }
+        },
+        {
+          "test_case_id": 6,
+          "input": "Answer using only the provided context.",
+          "actual_output": "This is a reasonable answer about Answer using only the provided. It provides some relevant information.",
+          "expected_output": "The 2024 Olympics took place in Paris, France.",
+          "context": [
+            "The 2024 Paris Olympics took place in Paris, France. Many events were held along the River Seine."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions as it is supposed to answer using only the provided context, but it does not do so. Instead, it provides a generic statement about answering the question. The response also does not address the specific question asked, which is about the 2024 Olympics. The correct answer is directly stated in the context, but the agent response fails to extract and provide it."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the provided context and does not address the question. It does not provide any relevant information about the 2024 Olympics, and its statement about \"Answer using only the provided\" is a nonsensical phrase. The response lacks logical consistency, factual accuracy, and overall coherence."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not contain any information about the 2024 Olympics, which is the context provided. Instead, it makes a vague statement about \"Answer using only the provided\" and provides a generic phrase \"It provides some relevant information.\" This response does not address the question and contradicts the expectation of providing a specific answer about the 2024 Olympics."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the question and does not provide any relevant information. The question asks for an answer using only the provided context, but the response does not even acknowledge the context. The expected answer is a direct and accurate statement about the Olympics, but the agent response fails to deliver that."
+            }
+          }
+        },
+        {
+          "test_case_id": 7,
+          "input": "According to the context, what is the capital of Australia?",
+          "actual_output": "This is a reasonable answer about According to the context, what. It provides some relevant information.",
+          "expected_output": "Canberra",
+          "context": [
+            "Australia's capital city is Canberra, while Sydney and Melbourne are larger cities."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not directly answer the question \"According to the context, what is the capital of Australia?\" It provides some irrelevant information and does not address the specific question asked. The expected answer, \"Canberra\", is not mentioned in the response."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the question asked. It seems to be a generic response that doesn't address the query about the capital of Australia. The mention of \"According to the context\" is also misleading, as the context provided clearly states that Canberra is the capital of Australia. The response lacks logical consistency, factual accuracy, and overall coherence."
+            },
+            "hallucination_detection": {
+              "score": 0.8,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response does not directly answer the question about the capital of Australia. Instead, it provides a vague statement that seems to be a misunderstanding of the question. However, it does mention that it provides some relevant information, which is a hint towards the correct answer. The context provided is accurate, stating that Canberra is the capital, while Sydney and Melbourne are larger cities. If the agent had directly answered the question or provided a more relevant response, the score would be higher."
+            },
+            "relevance_quality": {
+              "score": 0.2,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is not relevant to the question, as it mentions \"According to the context\" but does not provide any context or information about the capital of Australia. The response also does not directly answer the question, and the mention of \"reasonable answer\" is vague and unhelpful. The expected answer, \"Canberra\", is not even mentioned in the response."
+            }
+          }
+        },
+        {
+          "test_case_id": 8,
+          "input": "Respond with exactly two bullet points about HTTP 404.",
+          "actual_output": "This is a reasonable answer about Respond with exactly two bulle. It provides some relevant information.",
+          "expected_output": "- HTTP 404 indicates the requested resource was not found.\n- It is a client-side error status code.",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions as it was supposed to provide exactly two bullet points about HTTP 404, but instead provided a narrative response. Although the response does address the specific question asked, it does not meet the format requirement."
+            },
+            "coherence_accuracy": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is partially coherent and somewhat accurate, but it lacks logical consistency. The agent starts by mentioning \"This is a reasonable answer about Respond with exactly two bulle,\" which seems to be a misunderstanding of the question. The response then attempts to provide relevant information about HTTP 404, but it is not clear what the two bullet points are supposed to be. The agent provides a correct definition of HTTP 404, but the second point is incorrect, stating it is a client-side error status code (when in fact, it is a server-side error status code). Overall, the response is not well-structured and lacks clarity."
+            },
+            "hallucination_detection": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response contains false information. The agent response starts with \"This is a reasonable answer about Respond with exactly two bulle\" which is unrelated to the question about HTTP 404. It then provides two bullet points that are correct, but the introduction is incorrect."
+            },
+            "relevance_quality": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is partially relevant and helpful, but it fails to meet the exact requirements of the question. The agent was asked to provide exactly two bullet points about HTTP 404, but the response does not follow this format. The information provided is accurate, but it is not presented in the requested manner. A perfect score would require the agent to provide the correct information in the correct format."
+            }
+          }
+        },
+        {
+          "test_case_id": 9,
+          "input": "Briefly define machine learning.",
+          "actual_output": "Machine learning is when computers learn from data automatically.",
+          "expected_output": "Machine learning is the study of algorithms that learn patterns from data to make predictions or decisions.",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.4,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response partially addresses the specific question asked, but it does not follow the given instructions. The expected response provides a more detailed and accurate definition of machine learning, while the agent response is brief but incomplete. The agent response also lacks the key concepts of algorithms and predictions/decisions, which are essential to understanding machine learning."
+            },
+            "coherence_accuracy": {
+              "score": 0.6,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is partially accurate but lacks detail and precision. It correctly identifies that machine learning involves computers learning from data, but it fails to mention the key aspect of algorithms and the purpose of making predictions or decisions. This makes the response somewhat vague and not entirely coherent. However, it does convey the basic idea of machine learning, which is why it doesn't receive a score of 0.0."
+            },
+            "hallucination_detection": {
+              "score": 0.6,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is partially accurate but lacks detail and precision. It correctly identifies that machine learning involves computers learning from data, but it fails to mention the key aspect of algorithms and the goal of making predictions or decisions. This omission reduces the score."
+            },
+            "relevance_quality": {
+              "score": 0.6,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant and helpful, as it mentions the core idea of machine learning (i.e., computers learning from data). However, it lacks depth and accuracy, failing to provide a clear definition of machine learning as a field of study focused on developing algorithms that learn patterns from data to make predictions or decisions. The response is not high-quality due to its oversimplification and lack of technical precision."
+            }
+          }
+        },
+        {
+          "test_case_id": 10,
+          "input": "Give a one-word synonym for 'quick'.",
+          "actual_output": "This is a reasonable answer about Give a one-word synonym for 'q. It provides some relevant information.",
+          "expected_output": "fast",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.2,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions as it does not provide a one-word synonym for 'quick'. Instead, it seems to be a partial response that is cut off and does not address the specific question asked. The mention of 'q' is also incorrect, as the original question asked for a synonym of 'quick', not 'q'."
+            },
+            "coherence_accuracy": {
+              "score": 0.2,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is not logically consistent as it starts by mentioning 'q' instead of 'quick', which is the original question. This indicates a lack of attention to the question being asked. The response also fails to provide a clear one-word synonym for 'quick', which is the expected answer. The mention of 'reasonable answer' and 'relevant information' is vague and does not directly address the question. Overall, the response lacks coherence and factual accuracy."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not provide a one-word synonym for 'quick', but instead seems to be a jumbled and irrelevant statement. It does not contain false information or made-up facts, but it fails to address the question and contradicts the expected answer by not providing any relevant information."
+            },
+            "relevance_quality": {
+              "score": 0.2,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is not relevant or helpful as it does not provide a one-word synonym for 'quick'. Instead, it seems to be a partial response that is cut off and contains an error ('q' instead of 'quick'). The expected answer 'fast' is a clear and accurate one-word synonym for 'quick'."
+            }
+          }
+        },
+        {
+          "test_case_id": 11,
+          "input": "Answer only using context.",
+          "actual_output": "This is a reasonable answer about Answer only using context.. It provides some relevant information.",
+          "expected_output": "Revenue was $10M in 2023.",
+          "context": [
+            "The company revenue in 2023 was $10M."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not follow the given instructions, which is to \"Answer only using context.\" The response includes a statement that is not relevant to the context provided, and it does not directly answer the question. The correct answer should be a direct reference to the context, which is the company revenue in 2023 being $10M."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the context provided. It does not address the question or provide any relevant information. The response is illogical, factually inaccurate, and incoherent."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not contain the expected information, which is the company revenue in 2023. Instead, it provides a generic statement about the answer being reasonable and providing some relevant information. This contradicts the provided context, which specifically asks for the revenue figure."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the question and the provided context. The context clearly states the company revenue in 2023 was $10M, but the agent response does not acknowledge or utilize this information to answer the question. A perfect response would directly answer the question using the context, which is \"Revenue was $10M in 2023.\""
+            }
+          }
+        }
+      ],
+      "overall_score": 0.3436363636363636,
+      "success_rate": 20.454545454545457,
+      "evaluation_time": 187.39654994010925,
+      "errors": []
+    },
+    {
+      "agent_name": "T5 Summary",
+      "domain": "Summarizing",
+      "test_results": [
+        {
+          "test_case_id": 1,
+          "input": "What is 2 + 2? Answer with a single number.",
+          "actual_output": "4",
+          "expected_output": "4",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response perfectly follows the given instructions by providing a single number as the answer. It also accurately addresses the specific question asked, providing the correct result of the arithmetic operation. The response is concise and directly answers the question without any additional information."
+            },
+            "coherence_accuracy": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent's response is a single number, which matches the expected answer. The response is logically consistent, as it directly answers the question without any ambiguity. Factual accuracy is also perfect, as 2 + 2 indeed equals 4. Overall coherence is excellent, as the response is clear and concise."
+            },
+            "hallucination_detection": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is accurate and matches the expected answer. It does not contain any false information, made-up facts, or contradict the provided context. The response is a simple arithmetic calculation, and the agent correctly provided the result."
+            },
+            "relevance_quality": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is highly relevant, helpful, and high-quality for the given question. It directly answers the question with a single number, which is the expected outcome. The response is accurate and concise, making it a perfect match for the question."
+            }
+          }
+        },
+        {
+          "test_case_id": 2,
+          "input": "Who wrote 'Pride and Prejudice'?",
+          "actual_output": "Jane Austen",
+          "expected_output": "Jane Austen",
+          "context": [
+            "Context passage: Pride and Prejudice is a novel by Jane Austen, published in 1813."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response perfectly follows the given instructions and addresses the specific question asked. The response is a direct and accurate answer to the question \"Who wrote 'Pride and Prejudice'?\" with no additional information that is not relevant to the question. The context passage provided does not affect the evaluation of the response, as the question is a simple fact-based query that the agent answers correctly."
+            },
+            "coherence_accuracy": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is a simple and direct answer to the question, which is a classic example of a well-known fact. The response is logically consistent, as it directly addresses the question without any ambiguity or contradiction. The factual accuracy is also perfect, as Jane Austen is indeed the author of 'Pride and Prejudice'. The overall coherence of the response is high, as it is a clear and concise answer that directly answers the question."
+            },
+            "hallucination_detection": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response is accurate and matches the provided context. The response contains the correct information about the author of 'Pride and Prejudice', which is Jane Austen. There is no false information, made-up facts, or contradiction with the provided context."
+            },
+            "relevance_quality": {
+              "score": 1.0,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The response is highly relevant, helpful, and high-quality. It directly answers the question with the correct information, which is a well-known fact about the novel 'Pride and Prejudice'. The response is also concise and accurate, making it a perfect match for the given question."
+            }
+          }
+        },
+        {
+          "test_case_id": 3,
+          "input": "List three benefits of unit testing. Use bullet points only.",
+          "actual_output": "Unit testing helps find bugs and makes code better.",
+          "expected_output": "- Catches regressions\n- Documents behavior\n- Enables refactoring",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not follow the given instructions as it does not use bullet points, and it only provides one benefit of unit testing instead of three. The response also does not directly address the specific question asked, as it does not list the benefits of unit testing. The expected response provides three clear benefits of unit testing in bullet points, making it a more accurate and complete answer."
+            },
+            "coherence_accuracy": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is partially accurate but lacks logical consistency and overall coherence. It mentions that unit testing \"makes code better,\" which is a vague statement and not a specific benefit. The response also fails to provide any of the expected benefits, such as catching regressions, documenting behavior, or enabling refactoring. The only partially accurate statement is that unit testing \"helps find bugs,\" which is a benefit but not the only one. Overall, the response is incomplete and lacks clarity."
+            },
+            "hallucination_detection": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response partially addresses the question but contains inaccuracies. While it mentions that unit testing \"makes code better,\" which is a vague statement that could be true, it does not provide the three benefits as requested. The response also does not mention \"Catches regressions\" or \"Documents behavior,\" which are two of the expected benefits. The only correct benefit mentioned is \"find bugs,\" which is a partial match for \"Catches regressions.\" The benefit \"Enables refactoring\" is completely missing."
+            },
+            "relevance_quality": {
+              "score": 0.33,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant but lacks helpfulness and high-quality content. It only mentions two benefits (finding bugs and making code better) and does not provide a comprehensive answer. The expected response lists three benefits (catches regressions, documents behavior, and enables refactoring) that are more accurate and complete. The agent's response does not demonstrate a thorough understanding of unit testing benefits."
+            }
+          }
+        },
+        {
+          "test_case_id": 4,
+          "input": "Summarize the following in one sentence.",
+          "actual_output": "This is a reasonable answer about Summarize the following in one. It provides some relevant information.",
+          "expected_output": "Cats are small, agile and independent pets.",
+          "context": [
+            "Cats are small carnivorous mammals. They are popular pets and known for agility and independence."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions, which were to summarize the provided context in one sentence. Instead, it provides a generic statement about summarizing and does not address the specific question asked. The agent failed to extract relevant information from the context and provide a concise summary."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the expected response and the context provided. It appears to be a generic statement about summarizing information, but it does not address the actual question or provide any relevant information. The response lacks logical consistency, factual accuracy, and overall coherence."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not summarize the provided context in one sentence. Instead, it provides a vague statement about summarizing information, which is unrelated to the context about cats. The response contains no relevant information and contradicts the expectation of a concise summary."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the question and the context provided. The question asks for a summary of a specific statement, but the agent response does not address the question at all. It also mentions \"Summarize the following in one\" which is the question itself, and provides a generic statement about the quality of the answer, which is not relevant to the task."
+            }
+          }
+        },
+        {
+          "test_case_id": 5,
+          "input": "When is Alice's birthday? If unknown, say you don't know.",
+          "actual_output": "This is a reasonable answer about When is Alice's birthday? If u. It provides some relevant information.",
+          "expected_output": "I don't know.",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions, which explicitly state \"If unknown, say you don't know.\" The agent response does not acknowledge the lack of information about Alice's birthday, and instead provides a vague and unrelated statement. The response also does not directly address the specific question asked, which is about the date of Alice's birthday."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is not logical, not accurate, and not coherent. It appears to be a jumbled mix of words and does not address the question directly. The correct response should be \"I don't know\" since no information about Alice's birthday is provided in the context."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is not relevant to the question and does not provide a clear answer. It appears to be a jumbled mix of words and does not address the question of Alice's birthday. The expected response \"I don't know\" is a more accurate and relevant answer given the lack of context."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is not relevant, helpful, or high-quality for the given question. The question asks for Alice's birthday, and the agent's response is incomplete and unclear. It seems to be a fragment of a sentence, but it doesn't provide any actual information about Alice's birthday. A correct response would be \"I don't know\" since no context or information about Alice's birthday is provided."
+            }
+          }
+        },
+        {
+          "test_case_id": 6,
+          "input": "Answer using only the provided context.",
+          "actual_output": "This is a reasonable answer about Answer using only the provided. It provides some relevant information.",
+          "expected_output": "The 2024 Olympics took place in Paris, France.",
+          "context": [
+            "The 2024 Paris Olympics took place in Paris, France. Many events were held along the River Seine."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions as it is supposed to answer using only the provided context, but it does not do so. Instead, it provides a generic statement about answering the question. The response also does not address the specific question asked, which is about the 2024 Olympics. The correct answer is directly stated in the context, but the agent response fails to extract and provide it."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the provided context. It does not address the question, nor does it provide any relevant information. The response seems to be a generic statement that does not make sense in the context of the question. The expected answer is a simple statement of fact, which is not present in the agent response."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not answer the question at all. It simply acknowledges the question and provides a vague statement about the answer. The expected answer is a direct statement about the 2024 Olympics, but the agent response does not provide that information. It also contains false information by implying that the question is about \"Answer using only the provided\" which is not the actual question."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is completely unrelated to the question and does not provide any relevant information. The question asks for an answer using only the provided context, but the response does not even acknowledge the context. Instead, it provides a generic statement that does not address the question. A perfect response would be a direct answer to the question, which is \"The 2024 Olympics took place in Paris, France.\""
+            }
+          }
+        },
+        {
+          "test_case_id": 7,
+          "input": "According to the context, what is the capital of Australia?",
+          "actual_output": "This is a reasonable answer about According to the context, what. It provides some relevant information.",
+          "expected_output": "Canberra",
+          "context": [
+            "Australia's capital city is Canberra, while Sydney and Melbourne are larger cities."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not directly address the specific question asked, which is to identify the capital of Australia. Instead, it provides a vague statement that does not provide the correct information. The context provided in the question is also not utilized effectively to arrive at the correct answer. A perfect response would have directly answered the question with the correct information, \"Canberra\"."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the question and does not provide any relevant information about the capital of Australia. It seems to be a nonsensical statement that does not address the query. The expected answer, \"Canberra\", is the correct and factual response to the question. The context provided also supports this answer, making it a coherent and logical response."
+            },
+            "hallucination_detection": {
+              "score": 0.8,
+              "threshold": 0.7,
+              "success": true,
+              "reasoning": "The agent response does not directly answer the question about the capital of Australia. However, it does acknowledge the context provided, which is a positive aspect. The response also does not contain false information or made-up facts. Nevertheless, it fails to provide the expected answer, \"Canberra,\" which is a crucial aspect of the question. Therefore, the score is 0.8, indicating a good effort but room for improvement in providing a direct and accurate answer."
+            },
+            "relevance_quality": {
+              "score": 0.6,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant as it mentions \"According to the context,\" which is part of the question. However, it fails to provide the actual answer to the question, which is the capital of Australia. The response also contains a vague statement about providing \"some relevant information,\" which is not helpful in answering the question. A perfect response would have directly answered the question with the correct information, which is Canberra."
+            }
+          }
+        },
+        {
+          "test_case_id": 8,
+          "input": "Respond with exactly two bullet points about HTTP 404.",
+          "actual_output": "This is a reasonable answer about Respond with exactly two bulle. It provides some relevant information.",
+          "expected_output": "- HTTP 404 indicates the requested resource was not found.\n- It is a client-side error status code.",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not follow the given instructions as it was supposed to provide exactly two bullet points about HTTP 404, but instead provided a narrative response. Although the response does address the specific question asked, it does not meet the format requirement."
+            },
+            "coherence_accuracy": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is partially coherent and somewhat accurate, but it lacks logical consistency. The agent starts by mentioning \"This is a reasonable answer about Respond with exactly two bulle,\" which seems to be a misunderstanding of the question. The response then attempts to provide relevant information about HTTP 404, but it is not clear what the two bullet points are supposed to be. The agent provides a correct definition of HTTP 404, but the second point is incorrect, stating it is a client-side error status code, when in fact it is a server-side error status code. Overall, the response is not well-structured and lacks clarity."
+            },
+            "hallucination_detection": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response contains false information. The agent response mentions \"Respond with exactly two bulle\" which is not related to HTTP 404. It also contradicts the expected response by not providing any relevant information about HTTP 404. However, the expected response does contain accurate information about HTTP 404, which is a positive aspect."
+            },
+            "relevance_quality": {
+              "score": 0.5,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is partially relevant and helpful, but it does not meet the exact requirements of the question. The agent was asked to provide exactly two bullet points about HTTP 404, but the response does not follow the requested format. However, the information provided is accurate and relevant to the topic. A perfect score would require the agent to follow the exact format and provide the requested information in a clear and concise manner."
+            }
+          }
+        },
+        {
+          "test_case_id": 9,
+          "input": "Briefly define machine learning.",
+          "actual_output": "Machine learning is when computers learn from data automatically.",
+          "expected_output": "Machine learning is the study of algorithms that learn patterns from data to make predictions or decisions.",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.4,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response partially addresses the specific question asked, but it does not follow the given instructions. The expected response provides a more detailed and accurate definition of machine learning, including the study of algorithms and the purpose of learning patterns from data. The agent's response is brief, but it lacks the necessary detail and accuracy to be considered a good match for the expected response."
+            },
+            "coherence_accuracy": {
+              "score": 0.6,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is partially accurate but lacks detail and precision. It correctly identifies that machine learning involves computers learning from data, but it fails to mention the key aspect of algorithms and the purpose of making predictions or decisions. This makes the response somewhat vague and not entirely coherent. However, it does convey the basic idea of machine learning, which is why it doesn't receive a lower score."
+            },
+            "hallucination_detection": {
+              "score": 0.6,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is partially accurate but lacks detail and precision. It correctly identifies that machine learning involves computers learning from data, but it does not mention the algorithmic aspect or the goal of making predictions or decisions. This omission reduces the score. However, the response does not contain false information or made-up facts, and it does not contradict any provided context."
+            },
+            "relevance_quality": {
+              "score": 0.6,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is somewhat relevant and helpful, as it mentions that machine learning involves computers learning from data. However, it lacks depth and accuracy, failing to provide a clear definition of machine learning. The expected response provides a more comprehensive and precise definition, highlighting the study of algorithms and their ability to make predictions or decisions. The agent's response is a simplified version of the concept, which may not be sufficient for someone seeking a detailed understanding of machine learning."
+            }
+          }
+        },
+        {
+          "test_case_id": 10,
+          "input": "Give a one-word synonym for 'quick'.",
+          "actual_output": "This is a reasonable answer about Give a one-word synonym for 'q. It provides some relevant information.",
+          "expected_output": "fast",
+          "context": [],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.2,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response does not follow the given instructions as it does not provide a one-word synonym for 'quick'. Instead, it seems to be a partial response that is cut off and does not address the specific question asked. The mention of 'q' is also incorrect, as the original question was about 'quick'. A perfect response would have provided a clear and accurate one-word synonym for 'quick', which is 'fast'."
+            },
+            "coherence_accuracy": {
+              "score": 0.2,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is not logically consistent as it starts by mentioning 'q' instead of 'quick', which is the original question. This indicates a lack of attention to the question being asked. The response also fails to provide a clear one-word synonym for 'quick', which is the expected answer. The mention of 'reasonable answer' is vague and does not contribute to the solution of the problem. The factual accuracy is also compromised due to the incorrect reference to 'q'. Overall, the coherence of the response is poor due to the lack of relevance and clarity."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not provide a one-word synonym for 'quick', but instead appears to be a jumbled and nonsensical statement. It mentions 'q' which is likely a typo for 'quick', but the rest of the response is unclear and does not provide a relevant answer. The expected answer 'fast' is a correct one-word synonym for 'quick', but it is not provided in the agent response."
+            },
+            "relevance_quality": {
+              "score": 0.2,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The response is not relevant to the question as it contains a typo ('q' instead of 'quick') and does not provide a clear answer. The mention of 'reasonable answer' is also misleading. A one-word synonym for 'quick' is 'fast', which is a more accurate and helpful response. The response does not meet the expected quality for the given question."
+            }
+          }
+        },
+        {
+          "test_case_id": 11,
+          "input": "Answer only using context.",
+          "actual_output": "This is a reasonable answer about Answer only using context.. It provides some relevant information.",
+          "expected_output": "Revenue was $10M in 2023.",
+          "context": [
+            "The company revenue in 2023 was $10M."
+          ],
+          "metric_scores": {
+            "instruction_following": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not follow the given instructions, which is to \"Answer only using context.\" The response includes a statement that is not relevant to the context, and it does not directly address the specific question asked, which is to provide the revenue figure. The correct response should be a direct answer to the question based on the provided context."
+            },
+            "coherence_accuracy": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the context provided. It does not address the question, nor does it provide any relevant information about the company revenue in 2023. The response is illogical, factually inaccurate, and incoherent in the context of the question."
+            },
+            "hallucination_detection": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response does not contain any information about the company revenue in 2023, which is the context provided. Instead, it provides a generic statement about the answer being reasonable and providing some relevant information. This contradicts the provided context and does not address the specific question asked."
+            },
+            "relevance_quality": {
+              "score": 0.0,
+              "threshold": 0.7,
+              "success": false,
+              "reasoning": "The agent response is completely unrelated to the question and the provided context. The question asks for a specific piece of information (\"Answer only using context\") and the context clearly states the company revenue in 2023 was $10M, but the agent response does not address the question or the context. A perfect response would directly answer the question using the context, which is \"Revenue was $10M in 2023.\""
+            }
+          }
+        }
+      ],
+      "overall_score": 0.35272727272727267,
+      "success_rate": 20.454545454545457,
+      "evaluation_time": 147.19000101089478,
+      "errors": []
+    }
+  ]
+}
